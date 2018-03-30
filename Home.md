@@ -18,12 +18,12 @@ Casos de uso / endpoints de api:
 
 Config
 * updatelocation: permite actualizar city y state
-*cangepassword: permite actualizar la clave
+* cangepassword: permite actualizar la clave
 
 
 ***
 
 
 * sign up: name, email, password
-*login: email y password.
+* login: email y password.
 logout:
