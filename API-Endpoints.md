@@ -11,18 +11,20 @@ POST /books {title: "seach title"}
 GET /users/userId/books [{_id,title, author, url},{{_id,title, author, url}] 
 
 * accepttrade (capaz hacer un patch??)
-POST /users/userId/trade  {_id}
+POST /users/acceptTrade/:bookId}
 
 * denytrade (capaz hacer un patch??)
-POST /users/userId/denytrade  {_id}
+POST /users/denytrade/:bookId 
+
+* canceltrade
+POST /users/cancelTrade/:bookId
 
 * gettraderequest
-GET /users/{userId}/trades [{_id,title, author, url},{{_id,title, author, url}] 
+GET /users/trades [{_id,title, author, url},{{_id,title, author, url}] 
 
 * gettraderequired
-GET /users/{userId}/required [{_id,title, author, url},{{_id,title, author, url}] 
+GET /users/required [{_id,title, author, url},{{_id,title, author, url}] 
 
 * DeleteBook
 DELETE /books/bookid
 
-* 
